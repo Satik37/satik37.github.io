@@ -39,6 +39,22 @@ const projects: Project[] = [
     github: 'https://github.com/Satik37/satik37.github.io',
     internal: true,
   },
+  {
+    title: 'SkydAI',
+    description: "Web app built for Italian insurance brokers to review policies and compare coverage using AI, with structured views, print-friendly summaries and mock/fallback handling when backend services are down.",
+    image: '/projects/project4.png',
+    tags: ['Node.js', 'Moleculer', 'Multer', 'Express', 'MongoDB', 'Vue3', 'Vite', 'TypeScript', 'PDF.js', 'Flutter', 'Dart', 'Turborepo', 'CSS', 'NATS', 'Redis', 'GoogleGenAI', ],
+    link: 'https://skydai.pages.dev',
+    github: 'https://github.com/Satik37/satik37.github.io',
+  },
+  {
+    title: 'TamsAtlas',
+    description: 'Alt-Fashion Trust & Store Directory. A curated, verified directory of alternative fashion stores with trust scores, customs intelligence, and shipping transparency.',
+    image: '/projects/project5.png',
+    tags: ['Three.js', 'React 19', 'TypeScript 7', 'Vite 8', 'Tailwind CSS 4', 'Lucide React', 'Vitest', 'Oxlint'],
+    link: 'https://tamsatlas.pages.dev',
+    github: 'https://github.com/Satik37/satik37.github.io',
+  },
 ];
 
 export const Projects = () => {
