@@ -147,11 +147,15 @@ export const Projects = () => {
               <div className='p-6 space-y-4'>
                 <div className='flex items-start justify-between'>
                   <h3 className='text-xl font-semibold group-hover:text-primary transition-colors'>
-                    {project.internal ? (
-                      <Link to={project.link} className='group-hover:text-primary'>{project.title}</Link>
-                    ) : (
-                      project.title
-                    )}
+                    <a
+                      href={project.link}
+                      target={project.internal ? undefined : '_blank'}
+                      rel={project.internal ? undefined : 'noopener noreferrer'}
+                      className='group-hover:text-primary'
+                      aria-label={`Open ${project.title} live project`}
+                    >
+                      {project.title}
+                    </a>
                   </h3>
                   <a
                     href={project.github}
