@@ -165,10 +165,10 @@ export const Hero = () => {
               </a>
               <AnimatedBorderButton
                 as='a'
-                // href='/CV_ENG_Saturnas Costantini Miliauskas.pdf'
-                href='/CV-Saturnas_Costantini_Miliauskas-Vinted.pdf'
-                // download='CV_ENG_Saturnas-Costantini-Miliauskas.pdf'
-                download='CV-Saturnas_Costantini_Miliauskas-Vinted.pdf'
+                href='/CV_ENG_Saturnas Costantini Miliauskas.pdf'
+                // href='/CV-Saturnas_Costantini_Miliauskas-Vinted.pdf'
+                 download='CV_ENG_Saturnas-Costantini-Miliauskas.pdf'
+               // download='CV-Saturnas_Costantini_Miliauskas-Vinted.pdf'
               >
                 <Download className='w-5 h-5' aria-hidden='true' />
                 Download CV
